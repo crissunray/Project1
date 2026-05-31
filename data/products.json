@@ -1,0 +1,33 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Wireless Headphones",
+      "description": "High quality wireless headphones with noise cancellation.",
+      "price": 99,
+      "thumbnail": "https://via.placeholder.com/320x240?text=Headphones"
+    },
+    {
+      "id": 2,
+      "title": "Mechanical Keyboard",
+      "description": "RGB mechanical keyboard with hot-swappable switches.",
+      "price": 79,
+      "thumbnail": "https://via.placeholder.com/320x240?text=Keyboard"
+    },
+    {
+      "id": 3,
+      "title": "Smartwatch",
+      "description": "Water-resistant smartwatch with heart-rate monitor.",
+      "price": 149,
+      "thumbnail": "https://via.placeholder.com/320x240?text=Smartwatch"
+    },
+    {
+      "id": 4,
+      "title": "Portable Charger",
+      "description": "10000mAh fast-charging portable power bank.",
+      "price": 29,
+      "thumbnail": "https://via.placeholder.com/320x240?text=Charger"
+    }
+  ],
+  "nextId": 5
+}
